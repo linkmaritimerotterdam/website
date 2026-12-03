@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Join the LINK Maritime mailing list</title>
+<meta name="description" content="Stay in the loop on LINK events, drinks and the next pub quiz.">
+<link rel="icon" href="../img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0a2238;--blue:#1592d6;--blue-dark:#0e6fa6}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  padding:32px 20px;text-align:center;color:#fff;font:16px/1.6 Inter,system-ui,sans-serif;
+  background:linear-gradient(180deg,#0a2238 0%,#11314f 100%)}
+img{height:44px;width:auto;margin-bottom:40px}
+h1{font:800 clamp(34px,9vw,56px)/1.1 Archivo,Inter,sans-serif;letter-spacing:-.02em;margin:0 0 18px;max-width:640px}
+p{font-size:clamp(17px,4.5vw,20px);max-width:460px;margin:0 0 36px;opacity:.9}
+.btn{display:block;width:100%;max-width:380px;padding:20px 28px;border-radius:999px;background:var(--blue);color:#fff;
+  font:700 20px/1.2 Inter,sans-serif;text-decoration:none;transition:.2s}
+.btn:hover{background:var(--blue-dark)}
+</style>
+</head>
+<body>
+<img src="../img/logo.png" alt="LINK Maritime">
+<h1>Join the LINK Maritime mailing list</h1>
+<p>Stay in the loop on LINK events, drinks and the next pub quiz.</p>
+<a class="btn" id="go" href="mailto:info@link-maritime.com?subject=Mailing%20list">Sign up by email</a>
+<script>
+const FORM_URL = "";
+if (FORM_URL) {
+  location.replace(FORM_URL);
+  document.getElementById("go").href = FORM_URL;
+  document.getElementById("go").textContent = "Sign up";
+}
+</script>
+</body>
+</html>
